@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4817](https://img.shields.io/badge/unsolved--science-PR_%234817-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4817)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of the open question from Section 6 (Concluding Remarks, Bullet 3) of Noga Alon, Peter Frankl, Hao Huang, Vojtěch Rödl, Andrzej Ruciński, and Benny Sudakov, *Large matchings in uniform hypergraphs and the conjectures of Erdős and Samuels* (`arXiv:1107.1219`, *JCTA* 2012; `FORM-22041`), on the **binomial model of distributed storage allocation**.
 
