@@ -1,0 +1,23 @@
+{
+  "title": "Binomial Distributed Storage Allocation: Optimal-Order $\\Theta(1/T)$ Threshold in Lean 4 (arXiv:1107.1219)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of the open question from Section 6 (Concluding Remarks, Bullet 3) of Noga Alon, Peter Frankl, Hao Huang, Vojtěch Rödl, Andrzej Ruciński, and Benny Sudakov, Large matchings in uniform hypergraphs and the conjectures of Erdős and Samuels (arXiv:1107.1219, JCTA 2012; FORM-22041), on the binomial model of distributed storage allocation.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1107.1219",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

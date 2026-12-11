@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Binomial Distributed Storage Allocation: Optimal-Order $\\Theta(1/T)$ Threshold in Lean 4 (arXiv:1107.1219)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/binomial-storage-allocation-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
