@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/binomial-storage-allocation-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25076066"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25076066"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25076065"
+    description: "Zenodo concept DOI (all versions)"
